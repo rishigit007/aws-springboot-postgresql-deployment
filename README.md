@@ -15,6 +15,9 @@ The objective of this project is to gain practical experience in AWS infrastruct
 
 ### High-Level Architecture
 
+<img width="558" height="434" alt="image" src="https://github.com/user-attachments/assets/413594ad-5a9a-4b9d-80a6-0efaeba71e72" />
+
+
 
 ### Architecture Components
 
